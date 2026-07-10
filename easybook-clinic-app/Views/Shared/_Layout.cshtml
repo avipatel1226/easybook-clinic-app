@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/easybook_clinic_app.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/custom.css" />
+
 </head>
 <body>
     <header>
@@ -25,6 +27,16 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
                         </li>
+
+                        <!-- Services + Appointments links -->
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-controller="Services" asp-action="Index">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-controller="Appointments" asp-action="Index">Appointments</a>
+                        </li>
+                        <!--added section end -->
+
                     </ul>
                     <partial name="_LoginPartial" />
                 </div>

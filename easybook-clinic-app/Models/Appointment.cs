@@ -7,17 +7,17 @@ namespace easybook_clinic_app.Models
         public int AppointmentId { get; set; }
 
         [Required]
-        public string PatientName { get; set; }
+        public string? PatientName { get; set; }
 
         [Required]
-        public string Email { get; set; }
+        public string? Email { get; set; }
 
         public DateTime Date { get; set; }
 
-        public string Time { get; set; }
+        public string? Time { get; set; }
 
         public int ServiceId { get; set; }
 
-        public Service Service { get; set; }
+        public Service? Service { get; set; }
     }
 }
